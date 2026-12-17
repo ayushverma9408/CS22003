@@ -175,6 +175,8 @@ The fixed setup and final instructions have fixed timing. The loop executes exac
 | JNZ taken | 3 | 10 |
 | JNZ not taken (last iteration) | 2 | 7 |
 
+The fixed setup takes 58 T-states and the final SHLD + HLT take 23 T-states. Each of the first seven iterations takes 60 T-states when the tested bit is zero, or 67 when it is one. The eighth iteration takes 57 T-states for a zero bit or 64 for a one bit. If the multiplier contains k set bits, total execution time is **558 + 7k T-states** (excluding external wait states).
+
 The `JNC SKIP` instruction is at 2012H and the `SKIP` label is at 2016H, so its machine code is `D2 16 20` (the target address is stored low byte first). The RAL instruction is at 201AH.
 
 ### 10. Instruction-wise execution flow
