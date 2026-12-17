@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400">
+<rect width="100%" height="100%" fill="#fff"/><style>text{font-family:Arial,sans-serif;fill:#172033;font-size:22px}.blk{fill:#edf3ff;stroke:#2457a6;stroke-width:3}.w{fill:none;stroke:#172033;stroke-width:3}.o{font-weight:bold;fill:#12633b}</style>
+<text x="35" y="45" font-size="28" font-weight="bold">Full Adder Using Two Half Adders</text>
+<rect class="blk" x="220" y="90" width="220" height="115" rx="12"/><text x="275" y="135" font-weight="bold">HALF ADDER 1</text><text x="270" y="170">A, B → S1, C1</text>
+<rect class="blk" x="540" y="90" width="220" height="115" rx="12"/><text x="595" y="135" font-weight="bold">HALF ADDER 2</text><text x="590" y="170">S1, Cin → S, C2</text>
+<text x="55" y="125">A, B</text><path class="w" d="M120 118 H220"/>
+<text x="455" y="255">Cin</text><path class="w" d="M500 245 V175 H540"/>
+<path class="w" d="M440 145 H540"/><text x="465" y="125">S1</text>
+<path class="w" d="M760 145 H900"/><text x="910" y="153" class="o">SUM</text>
+<path class="w" d="M330 205 V290 H500 V330"/><text x="275" y="320">C1</text>
+<path class="w" d="M650 205 V290 H610 V330"/><text x="665" y="320">C2</text>
+<path class="w" d="M500 330 H610"/><path class="w" d="M500 330 V350 H650"/><path class="w" d="M610 330 V350 H650"/>
+<rect class="blk" x="650" y="320" width="130" height="55" rx="10"/><text x="683" y="355">OR</text>
+<path class="w" d="M780 348 H900"/><text x="910" y="356" class="o">COUT</text>
+</svg>
