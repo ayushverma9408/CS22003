@@ -87,6 +87,7 @@ CS22003/
 | Lab 5 | Multiplication of two 8-bit numbers using bit rotation / shift-and-add; 16-bit product storage, flowchart and timing analysis | [Open Lab 5](Lab%205/README.md) |
 | Lab 6 | Integer square root of an 8-bit number using repeated subtraction of consecutive odd numbers; result and remainder storage | [Open Lab 6](Lab%206/README.md) |
 | Lab 7 | Block transfer of data using HL/DE pointers, accumulator, counter and loop; memory verification and timing analysis | [Open Lab 7](Lab%207/README.md) |
+| Lab 9 | (A) Count 1s and 0s in an 8-bit number; (B) arrange five 8-bit numbers in ascending order using bubble sort | [Open Lab 9](Lab%209/README.md) |
 
 ### Official syllabus experiments
 
