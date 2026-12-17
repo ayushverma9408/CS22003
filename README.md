@@ -88,6 +88,8 @@ CS22003/
 | Lab 6 | Integer square root of an 8-bit number using repeated subtraction of consecutive odd numbers; result and remainder storage | [Open Lab 6](Lab%206/README.md) |
 | Lab 7 | Block transfer of data using HL/DE pointers, accumulator, counter and loop; memory verification and timing analysis | [Open Lab 7](Lab%207/README.md) |
 | Lab 9 | (A) Count 1s and 0s in an 8-bit number; (B) arrange five 8-bit numbers in ascending order using bubble sort | [Open Lab 9](Lab%209/README.md) |
+| Lab 10 | Convert a two-digit packed BCD number to its equivalent 8-bit binary value | [Open Lab 10](Lab%2010/README.md) |
+| Lab 11 | Arrange five unsigned 8-bit numbers in descending order using bubble sort | [Open Lab 11](Lab%2011/README.md) |
 
 ### Official syllabus experiments
 
