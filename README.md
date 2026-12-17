@@ -51,7 +51,7 @@ This repository is intended to organize practical experiments, circuit designs, 
 
 ## Practical documentation
 
-The repository includes a detailed introductory handbook for the first class lab on microprocessors and the 8085 architecture. The official syllabus experiment sequence is documented separately below. Lab handouts and instructor-specific instructions take precedence for exact practical procedures and trainer-kit details.
+Labs 1–11 document the 8085 assembly-language practicals currently collected. **Lab 12 begins the Digital Logic practicals.** Digital Logic handbooks include truth tables, Boolean derivations, K-maps, gate-level diagrams, verification procedures and observation tables as appropriate. The official syllabus experiment sequence is documented separately below. Lab handouts and instructor-specific instructions take precedence for exact practical procedures and trainer-kit details.
 
 ## Repository structure
 
@@ -90,6 +90,7 @@ CS22003/
 | Lab 9 | (A) Count 1s and 0s in an 8-bit number; (B) arrange five 8-bit numbers in ascending order using bubble sort | [Open Lab 9](Lab%209/README.md) |
 | Lab 10 | Convert a two-digit packed BCD number to its equivalent 8-bit binary value | [Open Lab 10](Lab%2010/README.md) |
 | Lab 11 | Arrange five unsigned 8-bit numbers in descending order using bubble sort | [Open Lab 11](Lab%2011/README.md) |
+| Lab 12 | Design and verify half subtractor and full subtractor: truth tables, Boolean expressions, K-maps and gate-level circuits | [Open Lab 12](Lab%2012/README.md) |
 
 ### Official syllabus experiments
 
