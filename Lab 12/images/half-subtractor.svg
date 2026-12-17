@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6Z" fill="#334155"/></marker></defs>
+<rect width="1000" height="440" rx="18" fill="#f8fafc"/><text x="500" y="42" text-anchor="middle" font-family="Arial" font-size="27" font-weight="bold" fill="#0f172a">HALF SUBTRACTOR — GATE-LEVEL CIRCUIT</text>
+<g stroke="#334155" stroke-width="3" fill="none" marker-end="url(#arr)">
+<path d="M90 145 H280"/><path d="M90 145 V300 H280"/><path d="M90 250 H180 V330 H280"/>
+<path d="M90 250 H180 V175 H280"/>
+</g>
+<g font-family="Arial" font-size="22" fill="#0f172a"><text x="45" y="137">A</text><text x="45" y="258">B</text></g>
+<rect x="280" y="105" width="190" height="105" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<text x="375" y="150" text-anchor="middle" font-family="Arial" font-size="24" font-weight="bold" fill="#1e3a8a">XOR</text><text x="375" y="180" text-anchor="middle" font-family="Arial" font-size="18" fill="#1e3a8a">D = A ⊕ B</text>
+<path d="M470 157 H760" stroke="#334155" stroke-width="3" fill="none" marker-end="url(#arr)"/><text x="785" y="165" font-family="Arial" font-size="22" fill="#0f172a">Difference (D)</text>
+<rect x="165" y="285" width="95" height="62" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="3"/><text x="212" y="324" text-anchor="middle" font-family="Arial" font-size="22" font-weight="bold" fill="#92400e">NOT</text>
+<path d="M90 145 V315 H165" stroke="#334155" stroke-width="3" fill="none" marker-end="url(#arr)"/><text x="105" y="300" font-family="Arial" font-size="18" fill="#0f172a">A</text>
+<path d="M260 316 H330" stroke="#334155" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<rect x="330" y="275" width="190" height="85" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/><text x="425" y="310" text-anchor="middle" font-family="Arial" font-size="24" font-weight="bold" fill="#14532d">AND</text><text x="425" y="338" text-anchor="middle" font-family="Arial" font-size="18" fill="#14532d">A' · B</text>
+<path d="M520 317 H760" stroke="#334155" stroke-width="3" fill="none" marker-end="url(#arr)"/><text x="785" y="325" font-family="Arial" font-size="22" fill="#0f172a">Borrow (Bout)</text>
+<path d="M90 250 H140 V375 H300 V345 H330" stroke="#334155" stroke-width="3" fill="none" marker-end="url(#arr)"/><text x="115" y="400" font-family="Arial" font-size="18" fill="#0f172a">B</text>
+</svg>
