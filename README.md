@@ -68,6 +68,9 @@ CS22003/
 | Lab / Area | Topic | Documentation |
 |---|---|---|
 | Lab 1 — Introductory theory | Introduction to microprocessors; 8085 specifications, internal architecture, registers, bus architecture, pin signals, ALE and demultiplexing, memory/I/O, instruction cycles, interrupts and viva | [Open the detailed Lab 1 handbook](Lab%201/README.md) |
+| Lab 2 | Addition of two 8-bit numbers; sum and carry storage, opcode/timing tables, flowchart and verification | [Open Lab 2](Lab%202/README.md) |
+| Lab 3 — Experiment A | Addition of two 16-bit numbers; register-pair operations, carry storage and verification | [Open Lab 3](Lab%203/README.md) |
+| Lab 3 — Experiment B | Subtraction of two 8-bit numbers; difference and borrow storage, opcode/timing tables and verification | [Open Lab 3](Lab%203/README.md) |
 
 ### Official syllabus experiments
 
