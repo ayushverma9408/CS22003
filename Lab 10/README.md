@@ -136,7 +136,7 @@ LOOP:   ADD B
 
 **Program size:** 29 bytes.
 
-**Execution timing:** Initialisation and digit extraction take 58 T-states. The repeated-addition loop takes 9 × (4 + 5 + 10) + (4 + 5 + 7) = 189 T-states. Adding the units, storing the result and halting takes 24 T-states. Total = **271 T-states**, excluding external wait states.
+**Execution timing:** Initialisation and digit extraction take 73 T-states. The repeated-addition loop takes 9 × (4 + 5 + 10) + (4 + 5 + 7) = 187 T-states. Adding the units, storing the result and halting takes 24 T-states. Total = **284 T-states**, excluding external wait states.
 
 ## 9. Worked example and verification
 
