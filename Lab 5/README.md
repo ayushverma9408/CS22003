@@ -141,7 +141,7 @@ The fixed setup and final instructions have fixed timing. The loop executes exac
 | 200FH | LOOP: MOV A,C | 79 | 1 |
 | 2010H | RAR | 1F | 1 |
 | 2011H | MOV C,A | 4F | 1 |
-| 2012H | JNC SKIP | D2 1A 20 | 3 |
+| 2012H | JNC SKIP | D2 16 20 | 3 |
 | 2015H | DAD D | 19 | 1 |
 | 2016H | SKIP: MOV A,E | 7B | 1 |
 | 2017H | ADD A | 87 | 1 |
@@ -153,7 +153,7 @@ The fixed setup and final instructions have fixed timing. The loop executes exac
 | 201DH | JNZ LOOP | C2 0F 20 | 3 |
 | 2020H | SHLD 2052H | 22 52 20 | 3 |
 | 2023H | HLT | 76 | 1 |
-| **Total program size** | | | **34 bytes** |
+| **Total program size** | | | **36 bytes** |
 
 **Timing reference for the loop:**
 
@@ -175,7 +175,7 @@ The fixed setup and final instructions have fixed timing. The loop executes exac
 | JNZ taken | 3 | 10 |
 | JNZ not taken (last iteration) | 2 | 7 |
 
-The `JNC` target is 201AH? **Correction for address interpretation:** `JNC SKIP` is at 2012H and the `SKIP` label is at 2016H, so its encoded target is **16 20** (not 1A 20). The correct machine code bytes for that instruction are `D2 16 20`. The RAL instruction is at 201AH.
+The `JNC SKIP` instruction is at 2012H and the `SKIP` label is at 2016H, so its machine code is `D2 16 20` (the target address is stored low byte first). The RAL instruction is at 201AH.
 
 ### 10. Instruction-wise execution flow
 For each of the eight iterations:
