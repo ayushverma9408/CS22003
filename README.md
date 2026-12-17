@@ -15,7 +15,7 @@
 
 This repository is intended to organize practical experiments, circuit designs, truth tables, Boolean derivations, observations, and viva preparation for **Digital Logic and Microprocessor Laboratory (CS22003)**.
 
-**Repository focus:** Designing and verifying combinational and sequential digital circuits using truth tables, Boolean expressions, K-maps, logic gates, and laboratory observations.
+**Repository focus:** Digital logic design, 8085/8086 microprocessor architecture and assembly programming, peripheral interfacing, and application-based hardware/software experiments.
 
 **Tools and implementation:** Digital logic design and circuit simulation / hardware implementation as specified by each practical
 
@@ -51,22 +51,25 @@ This repository is intended to organize practical experiments, circuit designs, 
 
 ## Practical documentation
 
-The experiment index below should follow the official experiment sequence and the actual lab sheets. Circuit diagrams, truth tables, assembly listings, trainer-kit details, interfacing connections and observations will be documented as each experiment is added.
+The repository includes a detailed introductory handbook for the first class lab on microprocessors and the 8085 architecture. The official syllabus experiment sequence is documented separately below. Lab handouts and instructor-specific instructions take precedence for exact practical procedures and trainer-kit details.
 
 ## Repository structure
 
 ```text
 CS22003/
 ├── README.md
-├── Lab-01/
-│   ├── README.md
-│   ├── truth-tables/
-│   ├── circuit-diagrams/
-│   └── observations/
+├── Lab 1/
+│   └── README.md       # 8085 microprocessor introductory handbook
 └── ...
 ```
 
-## Experiment index
+## Lab and experiment index
+
+| Lab / Area | Topic | Documentation |
+|---|---|---|
+| Lab 1 — Introductory theory | Introduction to microprocessors; 8085 specifications, internal architecture, registers, bus architecture, pin signals, ALE and demultiplexing, memory/I/O, instruction cycles, interrupts and viva | [Open the detailed Lab 1 handbook](Lab%201/README.md) |
+
+### Official syllabus experiments
 
 | Area | Official experiment / task | Documentation |
 |---|---|---|
