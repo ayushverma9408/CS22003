@@ -91,6 +91,7 @@ CS22003/
 | Lab 10 | Convert a two-digit packed BCD number to its equivalent 8-bit binary value | [Open Lab 10](Lab%2010/README.md) |
 | Lab 11 | Arrange five unsigned 8-bit numbers in descending order using bubble sort | [Open Lab 11](Lab%2011/README.md) |
 | Lab 12 | Design and verify half subtractor and full subtractor: truth tables, Boolean expressions, K-maps and gate-level circuits | [Open Lab 12](Lab%2012/README.md) |
+| Lab 13 | Design and verify half adder and full adder: truth tables, Boolean expressions, K-map derivations, gate-level diagrams and full adder using two half adders | [Open Lab 13](Lab%2013/README.md) |
 
 ### Official syllabus experiments
 
