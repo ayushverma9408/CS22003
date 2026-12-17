@@ -79,6 +79,8 @@ CS22003/
 | Lab 2 | Addition of two 8-bit numbers; sum and carry storage, opcode/timing tables, flowchart and verification | [Open Lab 2](Lab%202/README.md) |
 | Lab 3 — Experiment A | Addition of two 16-bit numbers; register-pair operations, carry storage and verification | [Open Lab 3](Lab%203/README.md) |
 | Lab 3 — Experiment B | Subtraction of two 8-bit numbers; difference and borrow storage, opcode/timing tables and verification | [Open Lab 3](Lab%203/README.md) |
+| Lab 4 | Subtraction of two 16-bit numbers; low-byte borrow propagation, final borrow storage, opcode/timing tables and verification | [Open Lab 4](Lab%204/README.md) |
+| Lab 5 | Multiplication of two 8-bit numbers using bit rotation / shift-and-add; 16-bit product storage, flowchart and timing analysis | [Open Lab 5](Lab%205/README.md) |
 
 ### Official syllabus experiments
 
