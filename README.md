@@ -68,6 +68,8 @@ CS22003/
 │   └── README.md       # 16-bit subtraction
 ├── Lab 5/
 │   └── README.md       # 8-bit shift-and-add multiplication
+├── Lab 6/
+│   └── README.md       # Integer square root using odd-number subtraction
 └── ...
 ```
 
@@ -81,6 +83,7 @@ CS22003/
 | Lab 3 — Experiment B | Subtraction of two 8-bit numbers; difference and borrow storage, opcode/timing tables and verification | [Open Lab 3](Lab%203/README.md) |
 | Lab 4 | Subtraction of two 16-bit numbers; low-byte borrow propagation, final borrow storage, opcode/timing tables and verification | [Open Lab 4](Lab%204/README.md) |
 | Lab 5 | Multiplication of two 8-bit numbers using bit rotation / shift-and-add; 16-bit product storage, flowchart and timing analysis | [Open Lab 5](Lab%205/README.md) |
+| Lab 6 | Integer square root of an 8-bit number using repeated subtraction of consecutive odd numbers; result and remainder storage | [Open Lab 6](Lab%206/README.md) |
 
 ### Official syllabus experiments
 
