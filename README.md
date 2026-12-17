@@ -1,4 +1,4 @@
-# CS22003 — Digital Logic Laboratory
+# CS22003 — Digital Logic and Microprocessor Laboratory
 
 <p align="center">
   <strong>National Institute of Technology Silchar</strong><br>
@@ -13,7 +13,7 @@
 
 ## About
 
-This repository is intended to organize practical experiments, circuit designs, truth tables, Boolean derivations, observations, and viva preparation for **Digital Logic Laboratory (CS22003)**.
+This repository is intended to organize practical experiments, circuit designs, truth tables, Boolean derivations, observations, and viva preparation for **Digital Logic and Microprocessor Laboratory (CS22003)**.
 
 **Repository focus:** Designing and verifying combinational and sequential digital circuits using truth tables, Boolean expressions, K-maps, logic gates, and laboratory observations.
 
@@ -21,15 +21,37 @@ This repository is intended to organize practical experiments, circuit designs, 
 
 > The experiment index below reflects the practical topics currently identified for this repository. Exact experiment numbering, hardware details, and evaluation requirements will follow the original laboratory sheets.
 
-## Topics covered
+## Official syllabus (NIT Silchar)
 
-- Half subtractor and full subtractor
-- Half adder and full adder
-- 4-bit BCD-to-Excess-3 code converter
-- 4:2 encoder and 2:4 decoder
-- 4-bit binary-to-Gray code converter
-- Gray-to-binary code converter
-- Truth tables, Boolean simplification, Karnaugh maps and circuit verification
+**L–T–P–C:** `0-0-3-1.5`  
+**Prerequisite:** Not specified in the published syllabus excerpt
+
+### 1. Digital Logic Design — Foundation Experiments
+
+- Realization of logic gates using universal NAND/NOR gates (Digital IC Trainer Kit).
+- Design of a 4-bit magnitude comparator (74xx series ICs).
+- Implementation of an 8:1 multiplexer using IC 74151 (Digital IC Trainer Kit).
+- Design of a 3-bit asynchronous ripple counter (flip-flop ICs, 7476).
+
+### 2. 8085/8086 Assembly Language Programming
+
+- Addition and subtraction of two 8-bit hexadecimal numbers, including carry/borrow.
+- Sorting N numbers in a data array.
+- BCD-to-hexadecimal conversion.
+
+### 3. Interfacing and Peripheral Programming
+
+- Interfacing a stepper motor to 8085/8086 using 8255.
+- Square-wave generation using 8255.
+
+### 4. Application-Based Experiments and Mini Project
+
+- Digital clock implementation.
+- Mini project: digital clock or traffic-light controller (integrated hardware/software).
+
+## Practical documentation
+
+The experiment index below should follow the official experiment sequence and the actual lab sheets. Circuit diagrams, truth tables, assembly listings, trainer-kit details, interfacing connections and observations will be documented as each experiment is added.
 
 ## Repository structure
 
@@ -46,13 +68,18 @@ CS22003/
 
 ## Experiment index
 
-| Experiment | Topic | Documentation |
+| Area | Official experiment / task | Documentation |
 |---|---|---|
-| 1 | Half subtractor and full subtractor | To be added with the corresponding lab sheet |
-| 2 | Half adder and full adder | To be added with the corresponding lab sheet |
-| 3 | 4-bit BCD-to-Excess-3 converter | To be added with the corresponding lab sheet |
-| 4 | 4:2 encoder and 2:4 decoder | To be added with the corresponding lab sheet |
-| 5 | 4-bit binary-to-Gray and Gray-to-binary converters | To be added with the corresponding lab sheet |
+| Digital logic | Universal NAND/NOR gate realization | To be added from lab sheet |
+| Digital logic | 4-bit magnitude comparator | To be added from lab sheet |
+| Digital logic | 8:1 multiplexer using 74151 | To be added from lab sheet |
+| Digital logic | 3-bit asynchronous ripple counter using 7476 | To be added from lab sheet |
+| 8085/8086 | 8-bit hexadecimal addition/subtraction | To be added from lab sheet |
+| 8085/8086 | Sorting N numbers in an array | To be added from lab sheet |
+| 8085/8086 | BCD-to-hexadecimal conversion | To be added from lab sheet |
+| Interfacing | Stepper motor using 8255 | To be added from lab sheet |
+| Interfacing | Square-wave generation using 8255 | To be added from lab sheet |
+| Mini project | Digital clock or traffic-light controller | To be added from lab sheet |
 
 ## What each experiment folder will contain
 
