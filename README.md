@@ -60,6 +60,14 @@ CS22003/
 ├── README.md
 ├── Lab 1/
 │   └── README.md       # 8085 microprocessor introductory handbook
+├── Lab 2/
+│   └── README.md       # 8-bit addition
+├── Lab 3/
+│   └── README.md       # 16-bit addition and 8-bit subtraction
+├── Lab 4/
+│   └── README.md       # 16-bit subtraction
+├── Lab 5/
+│   └── README.md       # 8-bit shift-and-add multiplication
 └── ...
 ```
 
