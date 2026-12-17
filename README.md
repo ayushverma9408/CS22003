@@ -92,6 +92,7 @@ CS22003/
 | Lab 11 | Arrange five unsigned 8-bit numbers in descending order using bubble sort | [Open Lab 11](Lab%2011/README.md) |
 | Lab 12 | Design and verify half subtractor and full subtractor: truth tables, Boolean expressions, K-maps and gate-level circuits | [Open Lab 12](Lab%2012/README.md) |
 | Lab 13 | Design and verify half adder and full adder: truth tables, Boolean expressions, K-map derivations, gate-level diagrams and full adder using two half adders | [Open Lab 13](Lab%2013/README.md) |
+| Lab 14 | Design a 4-bit BCD-to-Excess-3 code converter using universal NAND/NOR gates; truth table, four K-maps, minimized expressions and verification | [Open Lab 14](Lab%2014/README.md) |
 
 ### Official syllabus experiments
 
