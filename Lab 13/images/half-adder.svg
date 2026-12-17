@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:Arial,sans-serif;fill:#172033;font-size:22px}.wire{stroke:#172033;stroke-width:3;fill:none}.gate{stroke:#2457a6;stroke-width:3;fill:#eaf2ff}.out{font-weight:bold;fill:#12633b}</style>
+<text x="35" y="48" font-size="28" font-weight="bold">Half Adder — Gate-Level Logic</text>
+<text x="35" y="132">A</text><text x="35" y="252">B</text>
+<path class="wire" d="M65 125 H180 V105 H285 M180 125 V225 H285 M65 245 H180"/>
+<path class="gate" d="M285 65 Q355 165 285 265 Q340 235 375 165 Q340 95 285 65Z"/>
+<text x="310" y="173" font-weight="bold">XOR</text>
+<path class="wire" d="M375 165 H650"/>
+<text x="670" y="173" class="out">SUM</text>
+<path class="gate" d="M285 275 H345 Q400 275 420 315 H285Z" opacity="0"/>
+<path class="gate" d="M285 215 Q335 215 375 255 Q335 295 285 295 Z"/>
+<text x="305" y="263" font-weight="bold">AND</text>
+<path class="wire" d="M180 125 V235 H285 M180 245 V275 H285 M375 255 H650"/>
+<text x="670" y="263" class="out">CARRY</text>
+</svg>
