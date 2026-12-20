@@ -147,7 +147,26 @@ NOSWAP: INX H
 **Program size:** 30 bytes.
 
 ### Timing notes
-Timing depends on the input data because the conditional jump and swap path depend on each comparison. For each comparison, the common instructions take 23 T-states (MOV A,M, MOV D,A, INX H, CMP M). The conditional JNC takes 10 T-states when taken (no swap) and 7 when not taken (swap). A swap adds 37 T-states. Pointer advance and inner-counter control add 21 T-states for a taken inner loop jump, or 18 for its final not-taken jump. Outer-loop control and initialisation add their own fixed timing. External wait states are excluded.
+
+Timing depends on the data because the conditional jump and swap path vary.
+
+**Instruction timing used:**
+- Common comparison: MOV A,M (7) + MOV D,A (4) + INX H (6) + CMP M (7) = **24 T-states**.
+- JNC: 10 T-states when taken (no swap), 7 when not taken (swap).
+- Swap instructions: MOV A,M (7) + DCX H (6) + MOV M,A (7) + INX H (6) + MOV A,D (4) + MOV M,A (7) = **37 T-states**.
+- Pointer/counter control: INX H (6) + DCR C (4) + JNZ INNER (10 taken, 7 not taken) = **20 T-states** for the first three comparisons of each pass and **17 T-states** for the final comparison.
+
+Therefore:
+- Non-final comparison, no swap: 24 + 10 + 20 = **54 T-states**.
+- Non-final comparison, swap: 24 + 7 + 37 + 20 = **88 T-states**.
+- Final comparison of a pass, no swap: 24 + 10 + 17 = **51 T-states**.
+- Final comparison of a pass, swap: 24 + 7 + 37 + 17 = **85 T-states**.
+
+The fixed overhead is 7 T-states for MVI B, 4 × (10 + 7) = 68 for the four pass initialisations, and 3 × (4 + 10) + (4 + 7) = 53 for outer-loop control. With no swaps, the 16 comparisons take 4 × (3 × 54 + 51) = 852 T-states. Thus, if S is the total number of swaps:
+
+**Total = 980 + 34S T-states.**
+
+For the worked input [35H, 12H, A0H, 08H, 5CH], the algorithm performs 5 swaps, so the total is **1150 T-states**. External wait states are excluded.
 
 ## 9. Worked example and verification
 
