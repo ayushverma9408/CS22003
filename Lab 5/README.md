@@ -254,7 +254,7 @@ The 8085 program multiplies two unsigned 8-bit numbers using an eight-iteration 
    Examine each multiplier bit; add the corresponding shifted multiplicand when that bit is 1.
 
 5. **What does RRC do?**  
-   It rotates the accumulator right through the carry flag.
+   It rotates the accumulator right circularly, copying the old bit 0 into bit 7 and CY.
 
 6. **How is the multiplier bit tested?**  
    The old least significant bit is copied into CY and bit 7 by RRC.
