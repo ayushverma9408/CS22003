@@ -58,13 +58,13 @@ From the truth table:
 
 Therefore:
 
-$
+$$
 S = \overline{A}B + A\overline{B} = A \oplus B
-$
+$$
 
-$
+$$
 C = AB
-$
+$$
 
 ### 4.3 K-map derivation
 
@@ -77,9 +77,9 @@ $
 
 The two 1s are isolated; no adjacent pair can be formed. Hence:
 
-$
+$$
 S = \overline{A}B + A\overline{B} = A \oplus B
-$
+$$
 
 **Carry K-map**
 
@@ -90,9 +90,9 @@ $
 
 The single 1 occurs at A=1, B=1:
 
-$
+$$
 C = AB
-$
+$$
 
 ### 4.4 Logic diagram
 
@@ -128,30 +128,30 @@ The half adder uses:
 
 The Sum output is 1 for minterms 1, 2, 4 and 7:
 
-$
+$$
 S = \overline{A}\,\overline{B}Cin
 + \overline{A}B\overline{Cin}
 + A\overline{B}\overline{Cin}
 + ABCin
-$
+$$
 
 This is the three-input XOR:
 
-$
+$$
 S = A \oplus B \oplus Cin
-$
+$$
 
 The Carry output is 1 whenever at least two of the three inputs are 1:
 
-$
+$$
 Cout = AB + ACin + BCin
-$
+$$
 
 An equivalent factored form is:
 
-$
+$$
 Cout = AB + (A \oplus B)Cin
-$
+$$
 
 ### 5.3 K-map derivation
 
@@ -166,13 +166,13 @@ Use a three-variable K-map with columns in Gray-code order **AB = 00, 01, 11, 10
 
 The four 1s are isolated in this K-map. The resulting minterm expression is:
 
-$
+$$
 S = \overline{A}\,\overline{B}Cin
 + \overline{A}B\overline{Cin}
 + A\overline{B}\overline{Cin}
 + ABCin
 = A \oplus B \oplus Cin
-$
+$$
 
 **Carry K-map**
 
@@ -188,9 +188,9 @@ Make three overlapping pairs:
 
 Therefore:
 
-$
+$$
 Cout = AB + BCin + ACin
-$
+$$
 
 ### 5.4 Logic diagram
 
@@ -205,21 +205,21 @@ A full adder can be implemented using:
 
 Let the first half adder add A and B:
 
-$
+$$
 S_1 = A \oplus B, \qquad C_1 = AB
-$
+$$
 
 Let the second half adder add S1 and Cin:
 
-$
+$$
 S = S_1 \oplus Cin, \qquad C_2 = S_1Cin
-$
+$$
 
 Combine the two carry outputs:
 
-$
+$$
 Cout = C_1 + C_2 = AB + (A \oplus B)Cin
-$
+$$
 
 ![Full adder using two half adders](images/full-adder-two-half-adders.svg)
 
