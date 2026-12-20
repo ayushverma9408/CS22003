@@ -44,7 +44,7 @@ The sorted result overwrites the original array.
 
 ## 5. Flowchart
 
-\`\`\`mermaid
+```mermaid
 flowchart TD
  A([Start]) --> B[Set pass counter B = 04H]
  B --> C[HL = 2050H]
@@ -62,13 +62,13 @@ flowchart TD
  L --> M{B = 0?}
  M -- No --> C
  M -- Yes --> N([HLT])
-\`\`\`
+```
 
 ## 6. 8085 assembly-language program
 
 **Program starting address: 2000H**
 
-\`\`\`asm
+```asm
         MVI B, 04H
 
 OUTER:  LXI H, 2050H
@@ -94,7 +94,7 @@ NOSWAP: INX H
         DCR B
         JNZ OUTER
         HLT
-\`\`\`
+```
 
 ## 7. Instruction explanation
 
