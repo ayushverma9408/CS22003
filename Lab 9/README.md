@@ -129,8 +129,8 @@ ZERO:   DCR B
 | 2009H | RRC | 0F | 1 | 1 | 4 |
 | 200AH | MOV D,A | 57 | 1 | 1 | 4 |
 | 200BH | JNC ZERO | D2 0F 20 | 3 | 3 taken / 2 not taken | 10 / 7 |
-| 200EH | INR C | 0C | 1 | 1 | 5 |
-| 200FH | DCR B | 05 | 1 | 1 | 5 |
+| 200EH | INR C | 0C | 1 | 1 | 4 |
+| 200FH | DCR B | 05 | 1 | 1 | 4 |
 | 2010H | JNZ LOOP | C2 08 20 | 3 | 3 taken / 2 not taken | 10 / 7 |
 | 2013H | MOV A,C | 79 | 1 | 1 | 4 |
 | 2014H | STA 2051H | 32 51 20 | 3 | 4 | 13 |
@@ -141,7 +141,19 @@ ZERO:   DCR B
 
 **Program size:** 30 bytes.
 
-Timing varies with the input bits because the conditional jump and increment are data-dependent. For each of the first seven iterations, the loop takes 37 T-states if the examined bit is 0 and 39 T-states if it is 1. The eighth iteration takes 34 T-states for 0 and 36 T-states for 1. Initialisation takes 31 T-states and the output/store/halt section takes 48 T-states. Therefore, for an input containing k set bits, total execution time is **372 + 2k T-states**, excluding external wait states.
+Timing varies with the input bits because the conditional jump and increment are data-dependent. INR C and DCR B each take **4 T-states** on the 8085.
+
+For each of the first seven iterations:
+- Bit 0: MOV A,D (4) + RRC (4) + MOV D,A (4) + JNC taken (10) + DCR B (4) + JNZ taken (10) = **36 T-states**.
+- Bit 1: the JNC is not taken (7) and INR C executes (4), giving **37 T-states**.
+
+For the eighth iteration, JNZ is not taken, so the corresponding totals are **33 T-states** for bit 0 and **34 T-states** for bit 1. Initialisation takes 31 T-states and the output/store/halt section takes 48 T-states.
+
+The all-zero baseline is 31 + 7 × 36 + 33 + 48 = 364 T-states. Each set bit adds one T-state, so for an input containing k set bits:
+
+**Total = 364 + k T-states.**
+
+For ADH, k = 5, giving **369 T-states**, excluding external wait states.
 
 ## 9. Worked example and verification
 
