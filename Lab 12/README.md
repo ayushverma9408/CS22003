@@ -42,13 +42,13 @@ The four possible input combinations are:
 
 From the truth table:
 
-\[
+$
 D = A'B + AB' = A \oplus B
-\]
+$
 
-\[
+$
 B_{out} = A'B
-\]
+$
 
 Thus, the half subtractor requires:
 - One XOR gate for Difference.
@@ -65,9 +65,9 @@ Thus, the half subtractor requires:
 
 The two isolated 1s correspond to minterms m1 and m2:
 
-\[
+$
 D = A'B + AB' = A \oplus B
-\]
+$
 
 **Borrow Bout**
 
@@ -78,9 +78,9 @@ D = A'B + AB' = A \oplus B
 
 Only minterm m1 is 1:
 
-\[
+$
 B_{out} = A'B
-\]
+$
 
 ### 3.3 Half-subtractor logic circuit
 
@@ -109,27 +109,27 @@ The truth table is:
 
 Difference is 1 for minterms 1, 2, 4 and 7:
 
-\[
+$
 D = \Sigma m(1,2,4,7) = A \oplus B \oplus Bin
-\]
+$
 
 Borrow is 1 for minterms 1, 2, 3 and 7:
 
-\[
+$
 B_{out} = \Sigma m(1,2,3,7)
-\]
+$
 
 K-map simplification gives:
 
-\[
+$
 B_{out} = A'B + A'Bin + B Bin
-\]
+$
 
 An equivalent factored expression is:
 
-\[
+$
 B_{out} = A'B + (A \oplus B)'Bin
-\]
+$
 
 ### 3.5 Full-subtractor K-maps
 
@@ -144,12 +144,12 @@ Use the standard three-variable K-map column order **BC = 00, 01, 11, 10** (Gray
 
 The four 1s are isolated in the K-map. Therefore:
 
-\[
+$
 D = A'B'Bin + A'B Bin' + AB'Bin' + AB Bin
-\]
-\[
+$
+$
 \boxed{D = A \oplus B \oplus Bin}
-\]
+$
 
 **Borrow Bout — Σm(1, 2, 3, 7)**
 
@@ -165,9 +165,9 @@ Make overlapping pairs:
 
 Therefore:
 
-\[
+$
 \boxed{B_{out} = A'Bin + A'B + B Bin}
-\]
+$
 
 ### 3.6 Full-subtractor logic circuit
 
@@ -178,21 +178,21 @@ The full subtractor can be built from two half subtractors and one OR gate:
 2. Second half subtractor computes D1 − Bin, producing final difference D and borrow B2.
 3. The final borrow is B1 OR B2.
 
-\[
+$
 D_1 = A \oplus B,\quad B_1 = A'B
-\]
-\[
+$
+$
 D = D_1 \oplus Bin,\quad B_2 = D_1'Bin
-\]
-\[
+$
+$
 B_{out} = B_1 + B_2
-\]
+$
 
 This is equivalent to the simplified three-variable Boolean expression derived using the K-map.
 
 ## 4. Design / verification workflow
 
-\`\`\`mermaid
+```mermaid
 flowchart TD
  A([Start]) --> B[Identify inputs and outputs]
  B --> C[Construct the truth table]
@@ -207,7 +207,7 @@ flowchart TD
  K --> H
  J -- Yes --> L[Record observations]
  L --> M([Complete])
-\`\`\`
+```
 
 ## 5. Procedure
 
@@ -266,18 +266,18 @@ Borrow is required from the next higher bit. In one-bit form, the Difference is 
 
 The arithmetic result is −2. In binary subtractor output form, Difference = 0 and outgoing Borrow = 1, because:
 
-\[
+$
 A - B - Bin = D - 2B_{out}
-\]
-\[
+$
+$
 0 - 1 - 1 = 0 - 2(1) = -2
-\]
+$
 
 **Full subtractor:** 1 − 1 − 1
 
-\[
+$
 1 - 1 - 1 = -1 = 1 - 2(1)
-\]
+$
 
 Therefore Difference = 1 and Borrow = 1.
 
