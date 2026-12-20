@@ -18,7 +18,7 @@ The 8085 does not have a dedicated multiplication instruction. Unsigned multipli
 - The partial product is accumulated in HL, initially 0000H.
 - B is used as an eight-iteration counter.
 
-In each iteration, `RRC` rotates the accumulator right within itself: the old bit 0 is copied to both bit 7 and CY. The previous CY value is not shifted into bit 7. If CY = 1, the current 16-bit multiplicand is added to HL using `DAD D`. If CY = 1, the current 16-bit multiplicand is added to HL using `DAD D`. The multiplicand is then shifted left by one bit, preparing it for the next multiplier bit.
+In each iteration, `RRC` rotates the accumulator right within itself: the old bit 0 is copied to both bit 7 and CY. The previous CY value is not shifted into bit 7. If CY = 1, the current 16-bit multiplicand is added to HL using `DAD D`. The multiplicand is then shifted left by one bit, preparing it for the next multiplier bit.
 
 After eight iterations, HL contains the complete 16-bit unsigned product.
 
@@ -41,7 +41,7 @@ The product is stored little-endian: L (low byte) at 2052H and H (high byte) at 
 2. Load the multiplier from 2051H into C.
 3. Clear HL to 0000H; this register pair will hold the partial product.
 4. Load B with 08H to count eight multiplier bits.
-5. Copy C to A and execute `RRC`. The multiplier's least significant bit moves into CY.
+5. Copy C to A and execute `RRC`. The multiplier's least significant bit is copied into CY.
 6. Copy the rotated value back to C.
 7. If CY = 1, add DE to HL using `DAD D`. If CY = 0, skip the addition.
 8. Shift the 16-bit multiplicand DE left by one bit. The carry from shifting E is rotated into bit 0 of D.
