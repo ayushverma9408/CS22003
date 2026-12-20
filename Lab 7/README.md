@@ -132,7 +132,7 @@ The following addresses assume the program begins at 2000H. The conditional jump
 
 Total = 27 + (4 × 40) + 37 + 7 = **231 T-states**, excluding external wait states.
 
-For a block of n bytes (n ≥ 1), this program takes **44 + 40n T-states**, excluding external wait states.
+For a block of n bytes (n ≥ 1), this program takes **31 + 40n T-states**, excluding external wait states.
 
 ### 10. Instruction-wise execution flow
 1. `LXI H,2050H` sets the source pointer to 2050H.
