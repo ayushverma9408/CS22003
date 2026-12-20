@@ -162,11 +162,11 @@ Therefore:
 - Final comparison of a pass, no swap: 24 + 10 + 17 = **51 T-states**.
 - Final comparison of a pass, swap: 24 + 7 + 37 + 17 = **85 T-states**.
 
-The fixed overhead is 7 T-states for MVI B, 4 × (10 + 7) = 68 for the four pass initialisations, and 3 × (4 + 10) + (4 + 7) = 53 for outer-loop control. With no swaps, the 16 comparisons take 4 × (3 × 54 + 51) = 852 T-states. Thus, if S is the total number of swaps:
+The fixed overhead is 7 T-states for MVI B, 4 × (10 + 7) = 68 for the four pass initialisations, 3 × (4 + 10) + (4 + 7) = 53 for outer-loop control, and 7 for the final HLT. With no swaps, the 16 comparisons take 4 × (3 × 54 + 51) = 852 T-states. Thus, if S is the total number of swaps:
 
-**Total = 980 + 34S T-states.**
+**Total = 987 + 34S T-states.**
 
-For the worked input [35H, 12H, A0H, 08H, 5CH], the algorithm performs 5 swaps, so the total is **1150 T-states**. External wait states are excluded.
+For the worked input [35H, 12H, A0H, 08H, 5CH], the algorithm performs 5 swaps, so the total is **1157 T-states**. External wait states are excluded.
 
 ## 9. Worked example and verification
 
