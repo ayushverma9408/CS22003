@@ -362,7 +362,7 @@ NOSWAP: INX H
 **Program size:** 33 bytes.
 
 ### Timing notes
-The execution time depends on the data because the conditional branches and swap block depend on the comparison result. For reference, 8085 instruction timings used here are: register-to-register MOV = 4 T-states; memory MOV = 7; INX/DCX = 6; CMP M = 7; DCR = 5; conditional jump = 10 when taken and 7 when not taken; unconditional HLT = 7. The swap path adds the timings of its six instructions. The complete run executes four passes of four comparisons each. External wait states are not included.
+The execution time depends on the data because the conditional branches and swap block depend on the comparison result. For reference, 8085 instruction timings used here are: register-to-register MOV = 4 T-states; memory MOV = 7; INX/DCX = 6; CMP M = 7; DCR = 4; conditional jump = 10 when taken and 7 when not taken; unconditional HLT = 7. The swap path adds the timings of its six instructions. The complete run executes four passes of four comparisons each. External wait states are not included.
 
 ## 9. Worked example and verification
 
