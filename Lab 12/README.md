@@ -122,7 +122,7 @@ B_{out} = \Sigma m(1,2,3,7)
 K-map simplification gives:
 
 \[
-B_{out} = A'B + A'Bin + B,Bin
+B_{out} = A'B + A'Bin + B Bin
 \]
 
 An equivalent factored expression is:
@@ -145,7 +145,7 @@ Use the standard three-variable K-map column order **BC = 00, 01, 11, 10** (Gray
 The four 1s are isolated in the K-map. Therefore:
 
 \[
-D = A'B'Bin + A'B,Bin' + AB'Bin' + AB,Bin
+D = A'B'Bin + A'B Bin' + AB'Bin' + AB Bin
 \]
 \[
 \boxed{D = A \oplus B \oplus Bin}
@@ -166,7 +166,7 @@ Make overlapping pairs:
 Therefore:
 
 \[
-\boxed{B_{out} = A'Bin + A'B + B,Bin}
+\boxed{B_{out} = A'Bin + A'B + B Bin}
 \]
 
 ### 3.6 Full-subtractor logic circuit
