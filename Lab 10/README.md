@@ -15,9 +15,9 @@ For example:
 
 The conversion is:
 
-$
+$$
 \text{Binary value} = (\text{tens digit} \times 10) + \text{units digit}
-$
+$$
 
 The program extracts the two BCD digits, multiplies the tens digit by repeated addition, and adds the units digit.
 
