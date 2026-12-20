@@ -128,7 +128,7 @@ LOOP:   ADD B
 | 200FH | MVI A,00H | 3E 00 | 2 | 2 | 7 |
 | 2011H | MVI D,0AH | 16 0A | 2 | 2 | 7 |
 | 2013H | LOOP: ADD B | 80 | 1 | 1 | 4 |
-| 2014H | DCR D | 15 | 1 | 1 | 5 |
+| 2014H | DCR D | 15 | 1 | 1 | 4 |
 | 2015H | JNZ LOOP | C2 13 20 | 3 | 3 taken / 2 not taken | 10 / 7 |
 | 2018H | ADD C | 81 | 1 | 1 | 4 |
 | 2019H | STA 2051H | 32 51 20 | 3 | 4 | 13 |
@@ -136,7 +136,7 @@ LOOP:   ADD B
 
 **Program size:** 29 bytes.
 
-**Execution timing:** Initialisation and digit extraction take 73 T-states. The repeated-addition loop takes 9 × (4 + 5 + 10) + (4 + 5 + 7) = 187 T-states. Adding the units, storing the result and halting takes 24 T-states. Total = **284 T-states**, excluding external wait states.
+**Execution timing:** Initialisation and digit extraction take 73 T-states. The repeated-addition loop takes 9 × (4 + 4 + 10) + (4 + 4 + 7) = 177 T-states. Adding the units, storing the result and halting takes 24 T-states. Total = **274 T-states**, excluding external wait states.
 
 ## 9. Worked example and verification
 
