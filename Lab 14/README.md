@@ -89,15 +89,15 @@ The X entries represent don't-care combinations.
 
 Grouping the 1s with suitable don't-care cells gives:
 
-$
+$$
 W = A + BC + BD
-$
+$$
 
 Equivalent factored form:
 
-$
+$$
 W = A + B(C+D)
-$
+$$
 
 ### 6.2 K-map for X
 
@@ -110,15 +110,15 @@ $
 
 Grouping the 1s with suitable don't-care cells gives:
 
-$
+$$
 X = \overline{B}C + \overline{B}D + B\overline{C}\,\overline{D}
-$
+$$
 
 Equivalent factored form:
 
-$
+$$
 X = \overline{B}(C+D) + B\overline{(C+D)}
-$
+$$
 
 ### 6.3 K-map for Y
 
@@ -131,15 +131,15 @@ $
 
 Grouping the 1s with suitable don't-care cells gives:
 
-$
+$$
 Y = CD + \overline{C}\,\overline{D}
-$
+$$
 
 This is the XNOR function of C and D:
 
-$
+$$
 Y = C \odot D
-$
+$$
 
 ### 6.4 K-map for Z
 
@@ -152,9 +152,9 @@ $
 
 Grouping the 1s with suitable don't-care cells gives:
 
-$
+$$
 Z = \overline{D}
-$
+$$
 
 ## 7. Final simplified Boolean expressions
 
@@ -175,23 +175,23 @@ A universal gate can be used to implement any Boolean function. NAND and NOR are
 
 Use the NAND gate as an inverter by joining its inputs together:
 
-$
+$$
 A' = NAND(A,A),\quad B' = NAND(B,B),\quad C' = NAND(C,C),\quad D' = NAND(D,D)
-$
+$$
 
 A two-level NAND realization can be formed from the SOP expressions:
 
-$
+$$
 W = A + BC + BD
-$
+$$
 
-$
+$$
 X = B'C + B'D + BC'D'
-$
+$$
 
-$
+$$
 Y = CD + C'D',\qquad Z = D'
-$
+$$
 
 For an SOP expression, first form the complemented product terms with NAND gates, then combine them with a final NAND gate. Generate complemented literals using tied-input NAND gates wherever required. The diagram gives the output equations and the NAND-only implementation structure.
 
@@ -201,27 +201,27 @@ For an SOP expression, first form the complemented product terms with NAND gates
 
 A convenient product-of-sums form is:
 
-$
+$$
 W = (A+B)(A+C+D)
-$
+$$
 
-$
+$$
 X = (B+C+D)(B'+C')(B'+D')
-$
+$$
 
-$
+$$
 Y = (C+D')(D+C')
-$
+$$
 
-$
+$$
 Z = D'
-$
+$$
 
 Generate complemented literals using tied-input NOR gates:
 
-$
+$$
 A' = NOR(A,A),\quad B' = NOR(B,B),\quad C' = NOR(C,C),\quad D' = NOR(D,D)
-$
+$$
 
 For a POS expression, use NOR gates to form the complemented sum terms, followed by a final NOR gate to combine them. The diagram gives the output equations and the NOR-only implementation structure.
 
