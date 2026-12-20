@@ -15,9 +15,9 @@ For example:
 
 The conversion is:
 
-\[
+$
 \text{Binary value} = (\text{tens digit} \times 10) + \text{units digit}
-\]
+$
 
 The program extracts the two BCD digits, multiplies the tens digit by repeated addition, and adds the units digit.
 
@@ -43,7 +43,7 @@ The program extracts the two BCD digits, multiplies the tens digit by repeated a
 
 ## 5. Flowchart
 
-\`\`\`mermaid
+```mermaid
 flowchart TD
  A([Start]) --> B[Read packed BCD from 2050H]
  B --> C[Extract units nibble into C]
@@ -56,13 +56,13 @@ flowchart TD
  H -- Yes --> I[Add units digit C]
  I --> J[Store result at 2051H]
  J --> K([HLT])
-\`\`\`
+```
 
 ## 6. 8085 assembly-language program
 
 **Program starting address: 2000H**
 
-\`\`\`asm
+```asm
         LDA 2050H
         MOV B, A
 
@@ -87,7 +87,7 @@ LOOP:   ADD B
         ADD C
         STA 2051H
         HLT
-\`\`\`
+```
 
 ## 7. Instruction explanation
 
