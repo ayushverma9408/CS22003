@@ -18,7 +18,7 @@ The 8085 does not have a dedicated multiplication instruction. Unsigned multipli
 - The partial product is accumulated in HL, initially 0000H.
 - B is used as an eight-iteration counter.
 
-In each iteration, `RRC` rotates the multiplier right through the carry flag. The bit shifted out of bit 0 appears in CY. If CY = 1, the current 16-bit multiplicand is added to HL using `DAD D`. The multiplicand is then shifted left by one bit, preparing it for the next multiplier bit.
+In each iteration, `RRC` rotates the accumulator right within itself: the old bit 0 is copied to both bit 7 and CY. The previous CY value is not shifted into bit 7. If CY = 1, the current 16-bit multiplicand is added to HL using `DAD D`. If CY = 1, the current 16-bit multiplicand is added to HL using `DAD D`. The multiplicand is then shifted left by one bit, preparing it for the next multiplier bit.
 
 After eight iterations, HL contains the complete 16-bit unsigned product.
 
@@ -112,7 +112,7 @@ SKIP:   MOV A, E
 | `LXI H,0000H` | Clears the 16-bit partial product in HL. |
 | `MVI B,08H` | Sets the loop counter to eight bits. |
 | `MOV A,C` | Copies the current multiplier to A. |
-| `RRC` | Rotates A right through CY; the old bit 0 is placed in CY. |
+| `RRC` | Rotates A right circularly; the old bit 0 is copied to bit 7 and CY. |
 | `MOV C,A` | Saves the shifted multiplier. |
 | `JNC SKIP` | Skips the addition when the extracted multiplier bit is zero. |
 | `DAD D` | Adds DE to HL when the extracted bit is one. |
@@ -183,7 +183,7 @@ The `JNC SKIP` instruction is at 2012H and the `SKIP` label is at 2016H, so its 
 For each of the eight iterations:
 
 1. `MOV A,C` copies the current multiplier into A.
-2. `RRC` shifts the multiplier right through CY. The bit leaving bit 0 is the multiplier bit being tested.
+2. `RRC` rotates the multiplier right within A. The bit leaving bit 0 is copied to CY and is the multiplier bit being tested.
 3. `MOV C,A` saves the shifted multiplier.
 4. `JNC SKIP` checks the extracted bit. If it is zero, the addition is skipped.
 5. If the extracted bit is one, `DAD D` adds the current shifted multiplicand to the partial product HL.
@@ -257,7 +257,7 @@ The 8085 program multiplies two unsigned 8-bit numbers using an eight-iteration 
    It rotates the accumulator right through the carry flag.
 
 6. **How is the multiplier bit tested?**  
-   The old least significant bit is moved into CY by RRC.
+   The old least significant bit is copied into CY and bit 7 by RRC.
 
 7. **What does JNC do?**  
    It jumps when CY = 0, allowing the addition to be skipped for a zero multiplier bit.
@@ -281,7 +281,7 @@ The 8085 program multiplies two unsigned 8-bit numbers using an eight-iteration 
     It stores L at 2052H and H at 2053H.
 
 14. **What is the difference between RRC and RAL?**  
-    RRC rotates right through CY; RAL rotates left through CY.
+    RRC rotates A right circularly and copies bit 0 to CY; RAL rotates A left through the previous CY.
 
 15. **What is the role of B in this program?**  
     B counts the eight iterations.
